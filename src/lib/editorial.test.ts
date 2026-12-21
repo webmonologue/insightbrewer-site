@@ -33,7 +33,7 @@ describe('editorial site — rendered HTML', () => {
     const html = page();
     expect(html).toContain('AI와 애드테크 현장에서');
     expect(html).toContain('사업을 만들고,');
-    const headings = ['관심을 두는 일', '최근에 쓴 글', 'AI 비서는 어디에서, 어떤 권한으로 일할까', 'OpenAI 비즈니스 허브와 광고 계정, 무엇을 어디서 관리해야 할까', 'AI가 상품을 고르는 시대, 이커머스는 무엇을 열어야 할까', '함께 풀어볼 질문', '대화를 이어가고 싶다면'];
+    const headings = ['관심을 두는 일', '최근에 쓴 글', '추천 알고리즘은 내 취향을 얼마나 알고 있을까', 'AI 비서는 어디에서, 어떤 권한으로 일할까', 'OpenAI 비즈니스 허브와 광고 계정, 무엇을 어디서 관리해야 할까', '함께 풀어볼 질문', '대화를 이어가고 싶다면'];
     let previous = -1;
     for (const heading of headings) {
       const index = html.indexOf(heading);
@@ -41,9 +41,14 @@ describe('editorial site — rendered HTML', () => {
       previous = index;
     }
     const featured = html.match(/<article class="featured-post">[\s\S]*?<\/article>/)?.[0];
-    expect(featured).toContain('AI 비서는 어디에서, 어떤 권한으로 일할까');
-    expect(featured).toContain('AI 비서는 메일을 읽고 일정을 정리하며, 대화가 끝난 뒤에도 작업을 이어가는 방향으로 발전하고 있습니다.');
-    expect(featured).toContain('href="/blog/ai-비서-비교-구조-보안/"');
+    expect(featured).toContain('추천 알고리즘은 내 취향을 얼마나 알고 있을까');
+    expect(featured).toContain('여행을 준비하며 찾아본 영상이 여행을 다녀온 뒤에도 계속 추천됩니다.');
+    expect(featured).toContain('href="/blog/추천-알고리즘-취향-관리/"');
+    const recommendations = page('blog/추천-알고리즘-취향-관리');
+    expect(recommendations).toContain('추천을 조정하는 것만큼, 보고 싶은 콘텐츠를 직접 찾는 것도 중요합니다');
+    expect(recommendations).not.toContain('추천 밖의 경로도 중요합니다');
+    expect(recommendations).not.toContain('approvalHash');
+    expect(recommendations).not.toContain('publish:start');
     const assistants = page('blog/ai-비서-비교-구조-보안');
     for (const product of ['Dots', '피클', 'Meta Muse', 'Claude Duet', 'Gemini Task', 'Grok Bot', 'OpenClaw', 'Hermes Agent']) {
       expect(assistants).toContain(product);
