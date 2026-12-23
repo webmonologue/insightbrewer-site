@@ -3,7 +3,12 @@ name: Deploy
 on:
   push:
     branches: [main]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: "Send every published post URL to IndexNow after deploy"
+        type: boolean
+        default: false
 
 jobs:
   deploy:
@@ -12,6 +17,9 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history so the IndexNow step can diff against the previous push.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -30,3 +38,19 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           command: deploy
+
+      # Tell Naver (and other IndexNow engines) which posts changed. A failure here
+      # is reported in the log but does not fail the deploy.
+      - name: Notify search engines (IndexNow)
+        if: github.event_name == 'push' || inputs.indexnow_all
+        continue-on-error: true
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            node scripts/indexnow.mjs --all
+          else
+            node scripts/indexnow.mjs --base "$BEFORE_SHA" --head "$HEAD_SHA"
+          fi
