@@ -11,7 +11,7 @@ it('renders punctuation-adjacent Korean strong text in actual published articles
 it.each(['', 'blog'])('renders plain-text opening excerpts on /%s without Markdown link/emphasis syntax', (route) => {
   const excerpt = page(route).match(/<article class="featured-post">[\s\S]*?<div class="post-details">[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1];
   expect(excerpt).toBeDefined();
-  expect(excerpt).toContain('여행을 준비하며 찾아본 영상이 여행을 다녀온 뒤에도 계속 추천됩니다.');
+  expect(excerpt).toContain('광고 성과를 확인할 때 우리는 오랫동안 한 가지 질문에 익숙했습니다.');
   expect(excerpt).not.toContain('**');
   expect(excerpt).not.toMatch(/\[[^\]]+\]\(/);
 });
