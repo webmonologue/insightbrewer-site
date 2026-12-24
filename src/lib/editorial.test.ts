@@ -33,7 +33,7 @@ describe('editorial site — rendered HTML', () => {
     const html = page();
     expect(html).toContain('AI와 애드테크 현장에서');
     expect(html).toContain('사업을 만들고,');
-    const headings = ['관심을 두는 일', '최근에 쓴 글', '추천 알고리즘은 내 취향을 얼마나 알고 있을까', 'AI 비서는 어디에서, 어떤 권한으로 일할까', 'OpenAI 비즈니스 허브와 광고 계정, 무엇을 어디서 관리해야 할까', '함께 풀어볼 질문', '대화를 이어가고 싶다면'];
+    const headings = ['관심을 두는 일', '최근에 쓴 글', 'AI가 대신 골라주는 시대, 광고 성과는 무엇으로 확인할까요', '추천 알고리즘은 내 취향을 얼마나 알고 있을까', 'AI 비서는 어디에서, 어떤 권한으로 일할까', '함께 풀어볼 질문', '대화를 이어가고 싶다면'];
     let previous = -1;
     for (const heading of headings) {
       const index = html.indexOf(heading);
@@ -41,9 +41,14 @@ describe('editorial site — rendered HTML', () => {
       previous = index;
     }
     const featured = html.match(/<article class="featured-post">[\s\S]*?<\/article>/)?.[0];
-    expect(featured).toContain('추천 알고리즘은 내 취향을 얼마나 알고 있을까');
-    expect(featured).toContain('여행을 준비하며 찾아본 영상이 여행을 다녀온 뒤에도 계속 추천됩니다.');
-    expect(featured).toContain('href="/blog/추천-알고리즘-취향-관리/"');
+    expect(featured).toContain('AI가 대신 골라주는 시대, 광고 성과는 무엇으로 확인할까요');
+    expect(featured).toContain('광고 성과를 확인할 때 우리는 오랫동안 한 가지 질문에 익숙했습니다.');
+    expect(featured).toContain('href="/blog/ai-커머스-광고-성과-확인/"');
+    const aiCommerce = page('blog/ai-커머스-광고-성과-확인');
+    expect(aiCommerce).toContain('/images/ai-commerce-ad-measurement.png');
+    expect(aiCommerce).toContain('기여도가 아니라 증분으로 보기');
+    expect(aiCommerce).not.toContain('approvalHash');
+    expect(aiCommerce).not.toContain('publish:start');
     const recommendations = page('blog/추천-알고리즘-취향-관리');
     expect(recommendations).toContain('추천을 조정하는 것만큼, 보고 싶은 콘텐츠를 직접 찾는 것도 중요합니다');
     expect(recommendations).not.toContain('추천 밖의 경로도 중요합니다');
