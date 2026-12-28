@@ -15,6 +15,7 @@ const formatDate = (date: Date) => new Intl.DateTimeFormat('ko-KR', { year: 'num
       <p class="hero-deck">기술이 바꾸는 일의 방식, 데이터 너머의 시장, 사람과 사업을 잇는 기회. 관찰하고 실행하며 떠오른 질문을 이곳에 차분히 정리합니다.</p>
     </div>
     <aside class="hero-aside" aria-label="이 공간에 대하여">
+      <img class="hero-visual" src="/images/editorial/hero-insight-brewer.jpg" alt="흩어진 신호가 필터를 거쳐 인사이트로 추출되는 미니멀 일러스트" width="400" height="300" decoding="async" />
       <p class="aside-title">Between signals<br />and decisions.</p>
       <p>빠른 결론보다 좋은 질문을.<br />흩어진 정보보다 그 사이의 맥락을.</p>
       <a class="text-link" href="/about">조금 더 알아보기 <span aria-hidden="true">↗</span></a>
@@ -23,9 +24,9 @@ const formatDate = (date: Date) => new Intl.DateTimeFormat('ko-KR', { year: 'num
   <section class="section-grid" aria-labelledby="interests-title">
     <div class="section-label"><p class="eyebrow">AREAS OF INTEREST</p><h2 id="interests-title">관심을 두는 일</h2><p>기술, 시장, 사람을<br />서로 떨어뜨리지 않고 봅니다.</p></div>
     <div>
-      <div class="interest-row"><h3>AI와 일의 방식</h3><p>자동화할 수 있는 일과 사람이 판단해야 할 일을 구분합니다. 새로운 도구가 실제 업무의 어떤 문제를 풀 수 있는지 살핍니다.</p></div>
-      <div class="interest-row"><h3>애드테크와 데이터</h3><p>광고와 미디어의 변화를 따라가며, 숫자 뒤의 소비자와 시장을 읽습니다. 성과를 해석하는 맥락과 운영 기준에 관심이 있습니다.</p></div>
-      <div class="interest-row"><h3>사업개발과 연결</h3><p>기술의 가능성이 사업의 기회가 되는 지점을 탐색합니다. 제품과 시장의 접점, 함께할 파트너, 다음에 검토할 질문을 생각합니다.</p></div>
+      <div class="interest-row"><div class="interest-title"><img class="interest-icon" src="/images/editorial/area-ai-work.jpg" alt="" width="40" height="40" loading="lazy" decoding="async" /><h3>AI와 일의 방식</h3></div><p>자동화할 수 있는 일과 사람이 판단해야 할 일을 구분합니다. 새로운 도구가 실제 업무의 어떤 문제를 풀 수 있는지 살핍니다.</p></div>
+      <div class="interest-row"><div class="interest-title"><img class="interest-icon" src="/images/editorial/area-adtech-data.jpg" alt="" width="40" height="40" loading="lazy" decoding="async" /><h3>애드테크와 데이터</h3></div><p>광고와 미디어의 변화를 따라가며, 숫자 뒤의 소비자와 시장을 읽습니다. 성과를 해석하는 맥락과 운영 기준에 관심이 있습니다.</p></div>
+      <div class="interest-row"><div class="interest-title"><img class="interest-icon" src="/images/editorial/area-bd-connect.jpg" alt="" width="40" height="40" loading="lazy" decoding="async" /><h3>사업개발과 연결</h3></div><p>기술의 가능성이 사업의 기회가 되는 지점을 탐색합니다. 제품과 시장의 접점, 함께할 파트너, 다음에 검토할 질문을 생각합니다.</p></div>
     </div>
   </section>
   {featured && <section class="writing-section" aria-labelledby="writing-title">
