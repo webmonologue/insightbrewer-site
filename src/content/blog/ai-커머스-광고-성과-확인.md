@@ -7,6 +7,8 @@ tags:
   - 전환 측정
   - AI 커머스
 pubDate: 2026-12-24
+cover: /images/editorial/cover-ai-commerce-ads.jpg
+coverAlt: 여러 신호가 AI 필터를 거쳐 하나의 구매 결정 지점으로 모이는 추상 기하학 일러스트
 ---
 
 광고 성과를 확인할 때 우리는 오랫동안 한 가지 질문에 익숙했습니다. "이 구매는 어떤 매체/소스 광고를 보고 일어났는가."

@@ -8,11 +8,17 @@ const date = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: '2-digit
 const excerpt = markdownExcerpt(post.body, post.data.description);
 ---
 <article class="featured-post">
-  <div class="article-cover" aria-hidden="true">
-    <span class="cover-kicker">INSIGHT BREWER / JOURNAL</span>
-    <span class="cover-title">Notes<br />&amp; Context.</span>
-    <span class="cover-foot">관찰을 맥락으로, 생각을 글로.</span>
-  </div>
+  {post.data.cover ? (
+    <a class="article-cover article-cover--image" href={`/blog/${post.id}/`} aria-label={`${post.data.title} 글 읽기`}>
+      <img src={post.data.cover} alt={post.data.coverAlt ?? ''} loading="lazy" decoding="async" />
+    </a>
+  ) : (
+    <div class="article-cover" aria-hidden="true">
+      <span class="cover-kicker">INSIGHT BREWER / JOURNAL</span>
+      <span class="cover-title">Notes<br />&amp; Context.</span>
+      <span class="cover-foot">관찰을 맥락으로, 생각을 글로.</span>
+    </div>
+  )}
   <div class="post-details">
     <div class="post-meta"><span>{post.data.tags?.join(' · ')}</span><time datetime={post.data.pubDate.toISOString()}>{date}</time></div>
     <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
