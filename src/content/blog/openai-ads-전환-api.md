@@ -9,6 +9,8 @@ tags:
   - 전환 측정
 pubDate: 2026-10-12
 updatedDate: 2026-10-13
+cover: /images/editorial/svg/cover-openai-capi.svg
+coverAlt: 전환 신호가 API 브리지를 거쳐 전달되는 구조를 표현한 일러스트
 ---
 
 ChatGPT 광고를 집행하는 광고주도 클릭 이후의 결과를 확인해야 합니다. 광고를 누른 사람이 웹사이트에서 상품을 구매했는지, 회원가입이나 상담 신청을 마쳤는지 알아야 하기 때문입니다. OpenAI의 전환 측정은 이런 행동을 이벤트로 받아 광고 캠페인과 연결하는 방식입니다.[2]

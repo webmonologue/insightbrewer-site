@@ -9,6 +9,8 @@ tags:
   - AI 광고
   - 소비자 행동
 pubDate: 2026-10-11T15:55:30+09:00
+cover: /images/editorial/svg/cover-openai-sponsored.svg
+coverAlt: 대화형 탐색과 구매 확신이 맞닿는 흐름을 표현한 말풍선 기하학 일러스트
 ---
 
 OpenAI가 ChatGPT에서 광고를 본 뒤 기업의 AI 에이전트와 대화할 수 있는 ‘Sponsored Agents’를 발표했습니다. 2026년 9월 16일 발표 당시 미국의 일부 광고주를 대상으로 테스트 중인 광고 방식입니다.[1]

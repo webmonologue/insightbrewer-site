@@ -9,6 +9,8 @@ tags:
   - 타겟팅
   - 신규고객
 pubDate: 2026-09-15
+cover: /images/editorial/svg/cover-dmp-sequence.svg
+coverAlt: 시간 순서대로 이어지는 행동 단계를 원의 크기로 표현한 일러스트
 ---
 
 신차 기사를 자주 읽는 사람과 이번 주에 자동차 견적을 비교한 사람. 둘 다 ‘자동차에 관심 있는 사람’입니다.

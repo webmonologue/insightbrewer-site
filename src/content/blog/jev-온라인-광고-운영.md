@@ -8,6 +8,8 @@ tags:
   - 광고운영
 pubDate: 2026-09-21T11:35:24+09:00
 updatedDate: 2026-10-13
+cover: /images/editorial/svg/cover-jev-ad-ops.svg
+coverAlt: 빠른 판단 프레임과 자동화 접점을 상징하는 기하학 일러스트
 ---
 
 주말 동안 Threads와 X에서 유독 자주 눈에 띈 AI 모델이 있습니다. TypeSafe AI가 공개한 **Jev**입니다. 관심을 끈 이유는 더 긴 답변을 쓰거나 더 복잡한 문제를 풀어서가 아닙니다. 오히려 긴 문장을 생성하지 않고, 필요한 판단을 빠르게 내린다는 점이었습니다.[1]

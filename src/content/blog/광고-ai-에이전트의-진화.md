@@ -7,6 +7,8 @@ tags:
   - 애드테크
   - 광고 자동화
 pubDate: 2026-09-18T14:47:29+09:00
+cover: /images/editorial/svg/cover-ad-ai-agent.svg
+coverAlt: 분석에서 실행으로 확장되는 단계적 진화를 표현한 기하학 일러스트
 ---
 
 최근 OpenAI가 공개한 [「Reimagining advertising with AI」](https://openai.com/index/reimagining-advertising-with-ai/)를 읽었습니다. 광고를 본 사람이 기업이 제공하는 에이전트와 대화를 이어가는 **Sponsored Agents**, 그리고 자연어로 광고 캠페인을 생성·수정·분석하는 기능을 소개한 글입니다. Sponsored Agents는 발표 당시 미국의 일부 광고주를 대상으로 테스트 중이라고 합니다.[7]
